@@ -1,6 +1,6 @@
-# 🐙 Guía de Git y GitHub CLI (`gh`)
+# 🐙 Guía de Git y GitHub CLI 🐈‍⬛
 
-Repositorio con mis apuntes personales para aprender a usar **Git** y **GitHub desde la consola (`gh`)** sin relleno. 
+Repositorio con mis apuntes personales para aprender a usar **Git** y **GitHub desde la consola sin relleno. 🐈‍🐙
 
 Todo el contenido está traducido al español de forma directa, práctica y fácil, pensado para que cualquier persona pueda empezar a usar estás versiones y gestionar tus repositorios y proyectos.
 
